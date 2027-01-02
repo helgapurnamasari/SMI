@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT. Sinar Mitra Indojaya — Our Client</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#1B4D3E',
+        'laurel-gray': '#A2AEA6',
+        'laurel-tint': '#D9E6DC',
+        'obsidian': '#121413',
+        'light-primary': '#003629',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4D3E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#56615A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E6DC',
+        'light-on-secondary-container': '#131E18',
+        'light-tertiary': '#4C221C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F9F9F7',
+        'light-on-background': '#1A1C1B',
+        'light-surface': '#F9F9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F4F1',
+        'light-surface-container': '#EEEEEC',
+        'light-surface-container-high': '#E8E8E6',
+        'light-surface-container-highest': '#E2E3E0',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-variant': '#DCE5DF',
+        'light-on-surface-variant': '#404945',
+        'light-outline': '#707974',
+        'light-outline-variant': '#C0C9C3',
+        'dark-primary': '#9ED1BD',
+        'dark-on-primary': '#00382A',
+        'dark-primary-container': '#1B4D3E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BDC9C1',
+        'dark-on-secondary': '#131E18',
+        'dark-secondary-container': '#28332D',
+        'dark-on-secondary-container': '#D9E6DC',
+        'dark-tertiary': '#FAB6AC',
+        'dark-on-tertiary': '#4E241E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121413',
+        'dark-on-background': '#E2E3E0',
+        'dark-surface': '#121413',
+        'dark-surface-container-lowest': '#0D0F0E',
+        'dark-surface-container-low': '#1A1C1B',
+        'dark-surface-container': '#1E201F',
+        'dark-surface-container-high': '#282A29',
+        'dark-surface-container-highest': '#333534',
+        'dark-on-surface': '#E2E3E0',
+        'dark-surface-variant': '#404945',
+        'dark-on-surface-variant': '#C0C9C3',
+        'dark-outline': '#8A938E',
+        'dark-outline-variant': '#404945',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-padding-top: 84px; }
+  </style>
+  <!-- External lightweight visual libraries: Vanta.js (with Three.js), Rough Notation, Lottie-web -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js" defer></script>
+  <script src="https://unpkg.com/rough-notation/lib/rough-notation.iife.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie_light.min.js" defer></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-forest-green selection:text-light-on-primary">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="index.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded-sm">
+          <div class="w-9 h-9 rounded-DEFAULT bg-forest-green flex items-center justify-center border border-dark-outline-variant shrink-0">
+            <span class="material-symbols-outlined text-dark-on-primary-container text-title-md" aria-hidden="true">ac_unit</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface leading-tight">PT. Sinar Mitra Indojaya</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">NKV CS 3578130-046</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Home</a>
+          <a href="../section-about-us/AboutUs.html" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">About Us</a>
+          <a href="../section-our-product/OurProduct.html" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Our Product</a>
+          <a href="../section-our-client/OurClient.html" data-nav-link class="font-label text-label-lg text-dark-primary hover:text-dark-on-surface transition-colors duration-state-change">Our Client</a>
+          <a href="../section-coverage-area/CoverageArea.html" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Coverage Area</a>
+          <a href="../section-contact-us/ContactUs.html" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Contact Us</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../section-contact-us/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-DEFAULT bg-forest-green text-dark-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Order Grosir</span>
+          </a>
+
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi Seluler" class="grid grid-cols-2 gap-gutter-sm">
+          <a href="index.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-dark-surface-container text-dark-on-surface font-label text-label-lg">Home</a>
+          <a href="../section-about-us/AboutUs.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-dark-surface-container text-dark-on-surface font-label text-label-lg">About Us</a>
+          <a href="../section-our-product/OurProduct.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-dark-surface-container text-dark-on-surface font-label text-label-lg">Our Product</a>
+          <a href="../section-our-client/OurClient.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-forest-green text-dark-on-primary-container font-label text-label-lg">Our Client</a>
+          <a href="../section-coverage-area/CoverageArea.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-dark-surface-container text-dark-on-surface font-label text-label-lg">Coverage Area</a>
+          <a href="../section-contact-us/ContactUs.html" class="mobile-nav-item px-3 py-2.5 rounded-DEFAULT bg-dark-surface-container text-dark-on-surface font-label text-label-lg">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1">
+
+      <!-- 4. OUR CLIENT SECTION -->
+      <section id="our-client" class="bg-light-surface text-light-on-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase tracking-wider">Our Client</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+                Dipercaya oleh Mitra Kuliner &amp; Ritel Terkemuka
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Melayani kebutuhan pasokan protein dan frozen food untuk jaringan swalayan, restoran, hingga merek kuliner di Jawa Timur.
+            </p>
+          </div>
+
+          <!-- 6 Clients Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Supermarket &amp; Ritel</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Reny Swalayan</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">storefront</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pasokan produk frozen food dan daging beku kemasan ritel untuk pelanggan supermarket.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Restoran &amp; Kuliner</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Mie Toree</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">ramen_dining</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Suplai bahan baku daging dan olahan beku berkualitas untuk menjaga konsistensi cita rasa.</p>
+            </article>
+
+            <a href="https://sites.google.com/view/foyafood33/beranda?pli=1&amp;authuser=0" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary hover:bg-light-secondary-container transition-colors duration-state-change">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Mitra Kuliner</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Foya Food</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">open_in_new</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kemitraan distribusi bahan pangan beku dan olahan siap saji.</p>
+            </a>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Horeca &amp; Restoran</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">RM Padang Sederhana</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">restaurant_menu</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pemenuhan rutin potongan daging sapi impor standar tinggi untuk hidangan khas Nusantara.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">All You Can Eat</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Kakkoii AYCE</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">local_fire_department</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Distribusi berkesinambungan daging slice, shortplate, dan pelengkap steamboat.</p>
+            </article>
+
+            <a href="https://pentolboska.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary hover:bg-light-secondary-container transition-colors duration-state-change">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Produsen &amp; Kuliner</span>
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Pentol Bosca</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">open_in_new</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Suplai bahan baku daging sapi berkualitas — pentolboska.com</p>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- STICKY FOOTER (Always visible when user clicks or scrolls to other sections) -->
+    <footer class="sticky bottom-0 z-40 bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-2.5 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">
+            © PT. Sinar Mitra Indojaya
+          </span>
+          <span class="hidden md:inline-block font-mono text-mono-sm text-dark-primary">
+            Sen–Jum 08.30–17.30 WIB • Surabaya
+          </span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../section-coverage-area/CoverageArea.html" class="hidden sm:inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-DEFAULT border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">
+            <span>Cakupan Jatim</span>
+          </a>
+          <a href="../section-contact-us/ContactUs.html" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-DEFAULT bg-forest-green text-dark-on-primary-container hover:bg-light-primary font-label text-label-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+            <span>Hubungi Sales</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Scripts: Vanta.js, Rough Notation, Lottie-web, Tabs, Mobile Menu, Map Regions -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // 1. Mobile Navigation Drawer Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileDrawer.hasAttribute('hidden');
+          if (isHidden) {
+            mobileDrawer.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+            mobileIcon.textContent = 'close';
+          } else {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          }
+        });
+
+        document.querySelectorAll('.mobile-nav-item').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // 2. Active Navigation Link Highlight on Click
+      const navLinks = document.querySelectorAll('[data-nav-link]');
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navLinks.forEach(function (item) {
+            item.classList.remove('text-dark-primary');
+            item.classList.add('text-dark-on-surface-variant');
+          });
+          link.classList.remove('text-dark-on-surface-variant');
+          link.classList.add('text-dark-primary');
+        });
+      });
+
+      // 3. Product Category Tabs
+      const tabButtons = document.querySelectorAll('.product-tab-btn');
+      const tabPanels = document.querySelectorAll('.product-tab-panel');
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('aria-controls');
+          tabButtons.forEach(function (b) {
+            b.setAttribute('aria-selected', 'false');
+            b.setAttribute('tabindex', '-1');
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('text-light-on-surface-variant', 'hover:bg-light-secondary-container');
+          });
+          btn.setAttribute('aria-selected', 'true');
+          btn.setAttribute('tabindex', '0');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('text-light-on-surface-variant', 'hover:bg-light-secondary-container');
+
+          tabPanels.forEach(function (panel) {
+            if (panel.id === targetId) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // 4. Interactive East Java Coverage Area Regions
+      const regionData = {
+        surabaya: {
+          title: 'Gerbangkertosusila',
+          cities: 'Surabaya • Sidoarjo • Gresik • Mojokerto • Lamongan',
+          desc: 'Pengiriman harian langsung dari gudang berpendingin Jl. Raya Mastrip No. 185 C untuk Horeca, Supermarket, Mini Market, dan Toko Grosir.',
+          schedule: 'Jadwal: Setiap Hari Kerja'
+        },
+        malang: {
+          title: 'Malang Raya & Pasuruan',
+          cities: 'Kota Malang • Kab. Malang • Kota Batu • Pasuruan',
+          desc: 'Mendukung restoran, hotel wisata, kafe, dan agen frozen food dengan armada thermo-controlled langsung dari Surabaya.',
+          schedule: 'Jadwal: 3x Seminggu'
+        },
+        tapalkuda: {
+          title: 'Koridor Tapal Kuda',
+          cities: 'Probolinggo • Lumajang • Jember • Bondowoso • Banyuwangi',
+          desc: 'Rute logistik timur untuk mitra toko grosir, rumah makan, dan distributor daerah hingga ujung timur Jawa Timur.',
+          schedule: 'Jadwal: 2x Seminggu'
+        },
+        mataraman: {
+          title: 'Mataraman & Pantura',
+          cities: 'Kediri • Blitar • Tulungagung • Madiun • Tuban • Bojonegoro',
+          desc: 'Jangkauan distribusi barat & selatan Jawa Timur untuk kebutuhan grosir daging impor dan produk olahan beku.',
+          schedule: 'Jadwal: 2x Seminggu'
+        },
+        madura: {
+          title: 'Kepulauan Madura',
+          cities: 'Bangkalan • Sampang • Pamekasan • Sumenep',
+          desc: 'Pengiriman terjadwal melintasi Jembatan Suramadu untuk agen dan mitra kuliner di Pulau Madura.',
+          schedule: 'Jadwal: Terjadwal Mingguan'
+        }
+      };
+
+      const regionBtns = document.querySelectorAll('.region-btn');
+      const mapNodes = document.querySelectorAll('.map-node');
+
+      function selectRegion(key) {
+        const info = regionData[key] || regionData.surabaya;
+        document.getElementById('region-title').textContent = info.title;
+        document.getElementById('region-cities').textContent = info.cities;
+        document.getElementById('region-desc').textContent = info.desc;
+        document.getElementById('region-schedule').textContent = info.schedule;
+
+        regionBtns.forEach(function (b) {
+          if (b.getAttribute('data-region-btn') === key) {
+            b.classList.add('bg-forest-green', 'text-dark-on-primary-container');
+            b.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant');
+          } else {
+            b.classList.remove('bg-forest-green', 'text-dark-on-primary-container');
+            b.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant');
+          }
+        });
+      }
+
+      regionBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectRegion(btn.getAttribute('data-region-btn'));
+        });
+      });
+
+      mapNodes.forEach(function (node) {
+        node.addEventListener('click', function () {
+          selectRegion(node.getAttribute('data-region'));
+        });
+      });
+
+      // 5. Initialize Vanta.js Fog Background
+      try {
+        if (window.VANTA && window.VANTA.FOG) {
+          window.VANTA.FOG({
+            el: '#vanta-hero-bg',
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.0,
+            minWidth: 200.0,
+            highlightColor: 0x1b4d3e,
+            midtoneColor: 0x28332d,
+            lowlightColor: 0x0d0f0e,
+            baseColor: 0x121413,
+            blurFactor: 0.65,
+            speed: 1.1,
+            zoom: 1.05
+          });
+        }
+      } catch (e) {
+        // Fallback solid dark-surface background remains active
+      }
+
+      // 6. Initialize Rough Notation on Title & Tagline after fonts settle
+      try {
+        const initRoughNotation = function () {
+          if (!window.RoughNotation) return;
+          const titleEl = document.getElementById('rough-title');
+          const taglineEl = document.getElementById('rough-tagline');
+          if (titleEl) {
+            const titleAnno = window.RoughNotation.annotate(titleEl, {
+              type: 'underline',
+              color: '#9ED1BD',
+              strokeWidth: 3,
+              padding: 4,
+              animate: true,
+              animationDuration: 700
+            });
+            titleAnno.show();
+          }
+          if (taglineEl) {
+            const tagAnno = window.RoughNotation.annotate(taglineEl, {
+              type: 'box',
+              color: '#1B4D3E',
+              strokeWidth: 2,
+              padding: 4,
+              animate: true,
+              animationDuration: 800
+            });
+            tagAnno.show();
+          }
+        };
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(initRoughNotation);
+        } else {
+          window.addEventListener('load', initRoughNotation);
+        }
+      } catch (e) {
+        // Graceful fallback
+      }
+
+      // 7. Initialize Lightweight Inline Lottie Cold-Chain Pulse Animation
+      try {
+        if (window.lottie) {
+          const lottieContainer = document.getElementById('lottie-cold-chain');
+          if (lottieContainer) {
+            const coldChainPulseData = {
+              v: '5.7.4',
+              fr: 30,
+              ip: 0,
+              op: 60,
+              w: 64,
+              h: 64,
+              nm: 'ColdChainPulse',
+              ddd: 0,
+              assets: [],
+              layers: [
+                {
+                  ddd: 0,
+                  ind: 1,
+                  ty: 4,
+                  nm: 'OuterPulse',
+                  sr: 1,
+                  ks: {
+                    o: { a: 1, k: [{ t: 0, s: [85] }, { t: 45, s: [0] }, { t: 60, s: [0] }] },
+                    s: { a: 1, k: [{ t: 0, s: [50, 50] }, { t: 45, s: [110, 110] }, { t: 60, s: [110, 110] }] },
+                    p: { a: 0, k: [32, 32, 0] }
+                  },
+                  shapes: [
+                    { ty: 'el', p: { a: 0, k: [0, 0] }, s: { a: 0, k: [48, 48] } },
+                    { ty: 'st', c: { a: 0, k: [0.62, 0.82, 0.74, 1] }, o: { a: 0, k: 100 }, w: { a: 0, k: 3 } }
+                  ],
+                  ip: 0,
+                  op: 60,
+                  st: 0
+                },
+                {
+                  ddd: 0,
+                  ind: 2,
+                  ty: 4,
+                  nm: 'InnerCore',
+                  sr: 1,
+                  ks: {
+                    o: { a: 0, k: 100 },
+                    s: { a: 1, k: [{ t: 0, s: [92, 92] }, { t: 30, s: [104, 104] }, { t: 60, s: [92, 92] }] },
+                    p: { a: 0, k: [32, 32, 0] }
+                  },
+                  shapes: [
+                    { ty: 'el', p: { a: 0, k: [0, 0] }, s: { a: 0, k: [20, 20] } },
+                    { ty: 'fl', c: { a: 0, k: [0.106, 0.302, 0.243, 1] }, o: { a: 0, k: 100 } },
+                    { ty: 'st', c: { a: 0, k: [0.62, 0.82, 0.74, 1] }, o: { a: 0, k: 100 }, w: { a: 0, k: 2 } }
+                  ],
+                  ip: 0,
+                  op: 60,
+                  st: 0
+                }
+              ]
+            };
+            window.lottie.loadAnimation({
+              container: lottieContainer,
+              renderer: 'svg',
+              loop: true,
+              autoplay: true,
+              animationData: coldChainPulseData
+            });
+          }
+        }
+      } catch (e) {
+        // Graceful fallback
+      }
+    });
+  </script>
+
+
+</body></html>
